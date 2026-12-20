@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Patterns</title>
+</head>
+<body>
+    <h1>Validation Patterns</h1>
+    <form action="#" method="post">
+        <div>
+            <label for="eg-phone">Egyptian Mobile Number:</label><br>
+            <input type="tel" id="eg-phone" name="eg_phone" pattern="^(010|011|012|015)[0-9]{8}$" placeholder="01012345678" required>
+            <p>Format: 11 digits starting with 010, 011, 012, or 015.</p>
+        </div>
+
+        <div>
+            <label for="sa-phone">Saudi Mobile Number:</label><br>
+            <input type="tel" id="sa-phone" name="sa_phone" pattern="^05[0-9]{8}$" placeholder="0512345678" required>
+            <p>Format: 10 digits starting with 05.</p>
+        </div>
+
+        <div>
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" pattern="^[A-Za-z][A-Za-z0-9_]{2,15}$" placeholder="ziad_negm_26" required>
+            <p>Format: 3 to 16 characters, letters, digits, or underscores only, starting with a letter.</p>
+        </div>
+
+        <div>
+            <label for="strong-password">Strong Password:</label><br>
+            <input type="password" id="strong-password" name="password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).{8,}$" placeholder="StrongPass1" required>
+            <p>Format: at least 8 characters, including at least one uppercase letter, one lowercase letter, and one digit.</p>
+        </div>
+
+        <div>
+            <label for="national-id">Egyptian National ID (14 digits):</label><br>
+            <input type="text" id="national-id" name="national_id" pattern="^[23][0-9]{13}$" placeholder="30401010101234" required>
+            <p>Format: 14 digits starting with 2 (1900s birth century) or 3 (2000s birth century). Full validity also requires a real birth date and governorate code.</p>
+        </div>
+
+        <button type="submit">Validate</button>
+    </form>
+</body>
+</html>

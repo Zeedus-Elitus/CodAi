@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ziad Negm - Contact</title>
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="index.html#about">About</a> |
+            <a href="index.html#education">Education</a> |
+            <a href="skills.html">Skills</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <form action="#" method="post">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <br>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <br>
+            <div>
+                <label for="topic">Topic:</label>
+                <input type="text" id="topic" name="topic" required>
+            </div>
+            <br>
+            <fieldset>
+                <legend>Preferred Reply Method</legend>
+                <input type="radio" id="reply-email" name="reply_method" value="email" required>
+                <label for="reply-email">Email</label>
+
+                <input type="radio" id="reply-phone" name="reply_method" value="phone">
+                <label for="reply-phone">Phone</label>
+            </fieldset>
+            <br>
+            <div>
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+            </div>
+            <br>
+            <button type="submit">Send Message</button>
+        </form>
+
+        <hr>
+
+        <section>
+            <h2>Location</h2>
+            <iframe
+                title="Cairo University Location Map"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=31.195%2C30.020%2C31.225%2C30.036&amp;layer=mapnik"
+                width="480"
+                height="300"
+                loading="lazy">
+            </iframe>
+        </section>
+    </main>
+</body>
+</html>

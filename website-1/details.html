@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Additional Details</title>
+</head>
+<body>
+    <h1>Additional Details</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+        <div>
+            <label for="bio">About You (max 300 characters):</label><br>
+            <textarea id="bio" name="bio" rows="5" cols="45" maxlength="300" required></textarea>
+        </div>
+        <br>
+        <div>
+            <label for="cv">Upload CV (PDF, DOC, DOCX — single file):</label><br>
+            <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+        </div>
+        <br>
+        <button type="submit">Submit Details</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choices Form</title>
+</head>
+<body>
+    <h1>Preferences</h1>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Payment Method</legend>
+            <input type="radio" id="pay-cash" name="payment" value="cash" required>
+            <label for="pay-cash">Cash</label>
+
+            <input type="radio" id="pay-visa" name="payment" value="visa">
+            <label for="pay-visa">Visa</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Hobbies (Nested input inside label)</legend>
+            <label><input type="checkbox" name="hobbies" value="coding"> Coding</label><br>
+            <label><input type="checkbox" name="hobbies" value="gaming"> Gaming</label><br>
+            <label><input type="checkbox" name="hobbies" value="reading"> Reading</label><br>
+            <label><input type="checkbox" name="hobbies" value="football"> Football</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Location</legend>
+            <label for="governorate">Governorate:</label>
+            <select id="governorate" name="governorate" required>
+                <option value="">-- Select Governorate --</option>
+                <option value="Cairo">Cairo</option>
+                <option value="Giza">Giza</option>
+                <option value="Alexandria">Alexandria</option>
+                <option value="Dakahlia">Dakahlia</option>
+                <option value="Red Sea">Red Sea</option>
+                <option value="Beheira">Beheira</option>
+                <option value="Fayoum">Fayoum</option>
+                <option value="Gharbia">Gharbia</option>
+                <option value="Ismailia">Ismailia</option>
+                <option value="Menofia">Menofia</option>
+                <option value="Minya">Minya</option>
+                <option value="Qalyubia">Qalyubia</option>
+                <option value="New Valley">New Valley</option>
+                <option value="Suez">Suez</option>
+                <option value="Aswan">Aswan</option>
+                <option value="Assiut">Assiut</option>
+                <option value="Beni Suef">Beni Suef</option>
+                <option value="Port Said">Port Said</option>
+                <option value="Damietta">Damietta</option>
+                <option value="Sharkia">Sharkia</option>
+                <option value="South Sinai">South Sinai</option>
+                <option value="Kafr El Sheikh">Kafr El Sheikh</option>
+                <option value="Matrouh">Matrouh</option>
+                <option value="Luxor">Luxor</option>
+                <option value="Qena">Qena</option>
+                <option value="North Sinai">North Sinai</option>
+                <option value="Sohag">Sohag</option>
+            </select>
+        </fieldset>
+        <br>
+        <button type="submit">Save Choices</button>
+    </form>
+</body>
+</html>
