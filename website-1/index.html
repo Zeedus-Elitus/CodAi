@@ -5,38 +5,45 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ziad Negm - Portfolio</title>
 </head>
-<body>
 
-    <header>
-        <h1>Ziad Negm</h1>
-        <nav>
-            <a href="#about">About</a> |
-            <a href="#education">Education</a> |
-            <a href="#projects">Projects</a> |
-            <a href="skills.html">Skills</a> |
-            <a href="#contact">Contact Me</a>
+<body style="background-color: #f4f6fb; font-family: Arial, sans-serif; margin: 0;">
+
+    <!-- Task 1: Added header background-color with high-contrast text -->
+    <header style="background-color: #0a0f1f; padding: 24px; text-align: center;">
+        <!-- Task 1: h1 with color, font-size, and text-align -->
+        <h1 style="color: #22d3ee; font-size: 36px; text-align: center; margin: 0;">Ziad Negm</h1>
+        <!-- Task 1: Changed the Nav Links so that they pop out, and made it so that when I'm in a section, it's colored white, so that it shows the user where they are. -->
+        <nav style="margin: 16px auto;">
+            <a href="#about" style="color: #ffffff; margin: 0 10px;">About</a> |
+            <a href="#education" style="color: #22d3ee; margin: 0 10px;">Education</a> |
+            <a href="#projects" style="color: #22d3ee; margin: 0 10px;">Projects</a> |
+            <a href="skills.html" style="color: #22d3ee; margin: 0 10px;">Skills</a> |
+            <a href="#contact" style="color: #22d3ee; margin: 0 10px;">Contact Me</a> |
+            <a href="card.html" style="color: #22d3ee; margin: 0 10px;">Card</a>
         </nav>
     </header>
 
-    <hr>
+    <!-- Task 2: I made a circular profile picture using border-radies, and a border. -->
+    <div style="text-align: center; margin: 24px auto;">
+        <img src="profile.jpeg" alt="Ziad Negm" style="width: 250px; height: 250px; border-radius: 50%; border: 3px solid #22d3ee;">
+    </div>
 
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                Hello! I am Ziad Negm, an undergraduate student focusing on practical, applied software engineering. 
-                I enjoy building structured object-oriented systems in C++, designing UML diagrams, and exploring how 
+        <section id="about" style="background-color: #ffffff; padding: 24px; border: 1px solid #d5dbe8; border-radius: 12px; box-shadow: 0 4px 12px #d5dbe8; max-width: 700px; margin: 24px auto;">
+            <h2 style="color: #0a0f1f;">About Me</h2>
+            <!-- Task 1: Paragraph font-family (with fallback) and line-height between 1.5 and 1.7 -->
+            <p style="font-family: Arial, sans-serif; line-height: 1.6; color: #5b6478;">
+                Hello! I am Ziad Negm, an undergraduate student focusing on practical, applied software engineering.
+                I enjoy building structured object-oriented systems in C++, designing UML diagrams, and exploring how
                 computer networks and system architectures work under the hood.
             </p>
         </section>
 
-        <hr>
-
-        <section id="education">
-            <h2>Education</h2>
-            <p><strong>Cairo University</strong></p>
-            <p>Undergraduate Student — Fall 2026 Coursework:</p>
-            <ul>
+        <section id="education" style="background-color: #ffffff; padding: 24px; border: 1px solid #d5dbe8; border-radius: 12px; box-shadow: 0 4px 12px #d5dbe8; max-width: 700px; margin: 24px auto;">
+            <h2 style="color: #0a0f1f;">Education</h2>
+            <p style="font-family: Arial, sans-serif; line-height: 1.6; color: #0a0f1f;"><strong>Cairo University</strong></p>
+            <p style="font-family: Arial, sans-serif; line-height: 1.6; color: #5b6478;">Undergraduate Student — Fall 2026 Coursework:</p>
+            <ul style="color: #5b6478; line-height: 1.6;">
                 <li>Fundamentals of Software Engineering</li>
                 <li>Object-Oriented Programming (C++)</li>
                 <li>Computer Networks</li>
@@ -45,38 +52,36 @@
             </ul>
         </section>
 
-        <hr>
-
-        <section id="projects">
-            <h2>Projects</h2>
-            <ul>
+        <!-- Task 2: Projects card matching the section card style -->
+        <section id="projects" style="background-color: #ffffff; padding: 24px; border: 1px solid #d5dbe8; border-radius: 12px; box-shadow: 0 4px 12px #d5dbe8; max-width: 700px; margin: 24px auto;">
+            <h2 style="color: #0a0f1f;">Projects</h2>
+            <ul style="color: #5b6478; line-height: 1.6;">
                 <li>
-                    <strong>Multi-Class C++ OOP System:</strong> Designed an 8-class UML diagram and implemented a 
-                    C++ application using Code::Blocks with raw dynamic arrays (<code>User</code>, <code>Customer</code>, 
+                    <strong>Multi-Class C++ OOP System:</strong> Designed an 8-class UML diagram and implemented a
+                    C++ application using Code::Blocks with raw dynamic arrays (<code>User</code>, <code>Customer</code>,
                     <code>VipCustomer</code>, <code>DeliveryDetails</code>, <code>Campaign</code>, <code>Chef</code>, and <code>Order</code>).
                 </li>
                 <li>
-                    <strong>Smart Campus Parking System:</strong> Completed Phase 2 system design deliverables and 
-                    UML diagrams in draw.io for Software Engineering.
+                    <strong>Smart Campus Parking System:</strong> Completed Phase 2 system design deliverables and
+                    UML diagrams in draw.io for Software Engineering. The other half of the project was done by my teammates.
                 </li>
             </ul>
         </section>
 
-        <hr>
-
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Phone: <a href="tel:+201006226258">+20 100 622 6258</a></p>
-            <p>Email: <a href="mailto:ziadnegmm@gmail.com">ziadnegmm@gmail.com</a></p>
+        <section id="contact" style="background-color: #ffffff; padding: 24px; border: 1px solid #d5dbe8; border-radius: 12px; box-shadow: 0 4px 12px #d5dbe8; max-width: 700px; margin: 24px auto;">
+            <h2 style="color: #0a0f1f;">Contact Me</h2>
+            <p style="font-family: Arial, sans-serif; line-height: 1.6; color: #5b6478;">Phone: <a href="tel:+201006226258" style="color: #0a0f1f;">+20 100 622 6258</a></p>
+            <p style="font-family: Arial, sans-serif; line-height: 1.6; color: #5b6478;">Email: <a href="mailto:ziadnegmm@gmail.com" style="color: #0a0f1f;">ziadnegmm@gmail.com</a></p>
         </section>
     </main>
-    <footer>
-      <p>
+
+    <footer style="background-color: #0a0f1f; padding: 16px; text-align: center; margin-top: 32px;">
+        <p style="font-family: Arial, sans-serif; line-height: 1.5; color: #ffffff; margin: 0;">
             Repository:
-            <a href="https://github.com/Zeedus-Elitus/CodAi" target="_blank" rel="noopener noreferrer">
+            <a href="https://github.com/Zeedus-Elitus/CodAi" target="_blank" rel="noopener noreferrer" style="color: #22d3ee;">
                 GitHub — CodAi
             </a>
-      </p>
+        </p>
     </footer>
 
 </body>

@@ -5,59 +5,70 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ziad Negm - Skills</title>
 </head>
-<body>
+<body style="background-color: #f4f6fb; font-family: Arial, sans-serif; margin: 0;">
 
-    <header>
-        <h1>My Skills</h1>
-        <nav>
-            <a href="index.html">Back to Portfolio</a> |
-            <a href="index.html#about">About</a> |
-            <a href="index.html#education">Education</a> |
-            <a href="index.html#contact">Contact Me</a>
+    <header style="background-color: #0a0f1f; padding: 24px; text-align: center;">
+        <h1 style="color: #22d3ee; font-size: 36px; text-align: center; margin: 0;">My Skills</h1>
+        <nav style="margin: 16px auto;">
+            <a href="index.html" style="color: #22d3ee; margin: 0 10px;">Back to Portfolio</a> |
+            <a href="index.html#about" style="color: #22d3ee; margin: 0 10px;">About</a> |
+            <a href="index.html#education" style="color: #22d3ee; margin: 0 10px;">Education</a> |
+            <a href="index.html#contact" style="color: #22d3ee; margin: 0 10px;">Contact Me</a> |
+            <a href="card.html" style="color: #22d3ee; margin: 0 10px;">Card</a>
         </nav>
     </header>
 
-    <hr>
+    <!-- Task 3: Placed my skills in pills inside a centered card -->
+    <section style="background-color: #ffffff; padding: 24px; border: 1px solid #d5dbe8; border-radius: 12px; box-shadow: 0 4px 12px #d5dbe8; max-width: 700px; margin: 24px auto;">
+        <h2 style="color: #0a0f1f;">Skill Badges</h2>
+        <!-- Task 3: span with display: inline-block, pill styling, and high contrast -->
+        <span style="display: inline-block; background-color: #d9f7fc; color: #0a0f1f; padding: 8px 16px; border-radius: 20px; margin: 4px;">C++ and OOP</span>
+        <span style="display: inline-block; background-color: #d9f7fc; color: #0a0f1f; padding: 8px 16px; border-radius: 20px; margin: 4px;">UML and System Design</span>
+        <span style="display: inline-block; background-color: #d9f7fc; color: #0a0f1f; padding: 8px 16px; border-radius: 20px; margin: 4px;">HTML</span>
+        <span style="display: inline-block; background-color: #d9f7fc; color: #0a0f1f; padding: 8px 16px; border-radius: 20px; margin: 4px;">Problem Solving</span>
+        <span style="display: inline-block; background-color: #d9f7fc; color: #0a0f1f; padding: 8px 16px; border-radius: 20px; margin: 4px;">Time Management</span>
+    </section>
 
-    <table border="1" cellpadding="8" cellspacing="0">
-        <thead>
-            <tr>
-                <th colspan="3">Technical &amp; Soft Skills Overview</th>
-            </tr>
-            <tr>
-                <th>Category</th>
-                <th>Skill</th>
-                <th>Description / Example</th>
-            </tr>
-        </thead>
-        <tbody>
-            <!-- Technical Skills -->
-            <tr>
-                <td rowspan="3"><strong>Tech Skills</strong></td>
-                <td>C++ &amp; OOP</td>
-                <td>Built a multi-class system in Code::Blocks using inheritance and raw dynamic arrays for an OOP university project.</td>
-            </tr>
-            <tr>
-                <td>UML &amp; System Design</td>
-                <td>Created class diagrams and Phase 2 deliverables in draw.io for the Smart Campus Parking System term project.</td>
-            </tr>
-            <tr>
-                <td>HTML</td>
-                <td>Structuring web pages, navigation links, and tables using <code>rowspan</code> and <code>colspan</code>.</td>
-            </tr>
+    <!-- Task 3: I cleaned up the skills table, and placed it inside a centered card -->
+    <section style="background-color: #ffffff; padding: 24px; border: 1px solid #d5dbe8; border-radius: 12px; box-shadow: 0 4px 12px #d5dbe8; max-width: 700px; margin: 24px auto;">
+        <table style="width: 100%; border: 1px solid #d5dbe8;">
+            <thead style="background-color: #0a0f1f; color: #ffffff;">
+                <tr>
+                    <th colspan="3" style="padding: 12px; border: 1px solid #d5dbe8; text-align: left;">Technical and Soft Skills Overview</th>
+                </tr>
+                <tr>
+                    <th style="padding: 12px; border: 1px solid #d5dbe8; text-align: left;">Category</th>
+                    <th style="padding: 12px; border: 1px solid #d5dbe8; text-align: left;">Skill</th>
+                    <th style="padding: 12px; border: 1px solid #d5dbe8; text-align: left;">Description / Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="3" style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;"><strong>Tech Skills</strong></td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;">C++ and OOP</td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #5b6478; line-height: 1.5;">Built a multi-class system in Code::Blocks using inheritance and raw dynamic arrays for an OOP university project.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;">UML and System Design</td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #5b6478; line-height: 1.5;">Created class diagrams and Phase 2 deliverables in draw.io for the Smart Campus Parking System term project.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;">HTML</td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #5b6478; line-height: 1.5;">Structuring web pages, navigation links, and tables using <code>rowspan</code> and <code>colspan</code>.</td>
+                </tr>
 
-            <!-- Soft Skills -->
-            <tr>
-                <td rowspan="2"><strong>Soft Skills</strong></td>
-                <td>Problem Solving</td>
-                <td>Debugging memory management, dynamic arrays, and technical conflicts methodically to find root causes.</td>
-            </tr>
-            <tr>
-                <td>Time Management</td>
-                <td>Balancing coursework, midterms, and assignments during the semester (Yes. It is genuinely a required skill to survive college this term).</td>
-            </tr>
-        </tbody>
-    </table>
+                <tr>
+                    <td rowspan="2" style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;"><strong>Soft Skills</strong></td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;">Problem Solving</td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #5b6478; line-height: 1.5;">Debugging memory management, dynamic arrays, and technical conflicts methodically to find root causes.</td>
+                </tr>
+                <tr>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #0a0f1f;">Time Management</td>
+                    <td style="padding: 12px; border: 1px solid #d5dbe8; color: #5b6478; line-height: 1.5;">Balancing coursework, midterms, and assignments during the semester (Yes. It is genuinely a required skill to survive college this term).</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
 
 </body>
 </html>
